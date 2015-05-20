@@ -1,0 +1,1 @@
+![](http://www.tobias-schubert.com/github/github-tern-lint.png)
