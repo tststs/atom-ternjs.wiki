@@ -58,6 +58,8 @@ app.get('/dirr', function(req, res) {
 
 Now, you're going to copy and place all of them into **dontLoad** part (don't forget to remove the last comma, since we used a loop, there'll be extra comma at the end of the list), but please keep reading. Before you paste these into dontLoad, you also should add the files that are below at the top of the dontLoad, so ternjs won't have to analyze these files either.
 
+Are you all set? Now there's just one thing, we need to remove the packages we use from the final list. I use 13 packages but I had to remove 14 packages since one of the packages I use (bookshelf) is dependent to another package (knex). You may want to check it out.
+
     "node_modules/**/*.md",
     "node_modules/**/*.json",
     "node_modules/**/*.npmignore",
