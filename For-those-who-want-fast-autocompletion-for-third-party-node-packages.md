@@ -56,7 +56,7 @@ app.get('/dirr', function(req, res) {
 
 **Step 3. Last one, I promise!**
 
-Now, you're going to copy and place all of them into **dontLoad** part, but please keep reading. Don't forget to remove the last comma while doing that. Before you paste these into dontLoad, you also should add the files that are below at the top of the dontLoad, so ternjs won't have to analyze these files either.
+Now, you're going to copy and place all of them into **dontLoad** part (don't forget to remove the last comma, since we used a loop, there'll be extra comma at the end of the list), but please keep reading. Before you paste these into dontLoad, you also should add the files that are below at the top of the dontLoad, so ternjs won't have to analyze these files either.
 
     "node_modules/**/*.md",
     "node_modules/**/*.json",
