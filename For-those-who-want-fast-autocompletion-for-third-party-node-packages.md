@@ -33,6 +33,11 @@ Please keep in mind that yours may be different from mine in terms of plugins yo
 **Step 2. Get all directories that are available in node_modules.**
 
 The small script below will list all directories in a list, compatible with our JSON file, seperated by comma.
+I used Node's filesystem, so don't forget to include it, like below.
+
+```
+var fs = require('fs');
+```
 
 ```
 app.get('/dirr', function(req, res) {
