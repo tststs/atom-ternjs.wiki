@@ -1,5 +1,5 @@
 ### What's the deal?
-As many of you know, most of us have to exclude node_modules folder or atom-ternjs crashes due to number of files it has to analyze. If you don't, ternjs becomes very laggy and you may experience a lag while typing, and sometimes Atom crashes. I think it is caused because atom-ternjs is trying to analyze every file in node_modules (it doesn't have to!), so I decided to create a few rules and the results are very promising.
+As many of you know, most of us have to exclude node_modules folder or atom-ternjs crashes due to number of files it has to analyze. If you don't, ternjs becomes very laggy and you may experience a lag while typing, and sometimes Atom crashes. I think it is caused because atom-ternjs is trying to analyze every file in node_modules (it doesn't need to!), so I decided to create a few rules and the results are very promising.
 
 ### 
 Please keep in mind that latest version of atom-ternjs doesn't work well with this quick fix, so I use 0.12.2, it's the most stable version I tried as of now.
